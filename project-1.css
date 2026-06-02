@@ -1,0 +1,78 @@
+* {
+  margin: 0%;
+  box-sizing: border-box;
+}
+body {
+  background-color: #fadcdc;
+  font-size: 20px;
+  line-height: 40px;
+}
+#container-of-the-content {
+  width: 80%;
+  max-width: 1200px;
+  height: auto;
+  background-color: #ffffff;
+  text-align: justify;
+  border-radius: 30px;
+  padding: 50px;
+  margin: 30px auto;
+}
+
+#omelette-img {
+  border-radius: 10px;
+}
+
+#preparation-div {
+  margin-top: 20px;
+  background-color: #fff1f1;
+  border-radius: 20px;
+  padding: 20px;
+}
+
+#Ingredients-div {
+  margin-top: 20px;
+  box-shadow: 2px 2px 2px gray;
+  padding: 20px;
+  border-radius: 20px;
+}
+
+#Instructions-div {
+  margin: 30px 0px;
+  padding: 20px;
+  text-decoration: none;
+}
+
+h3,
+h2 {
+  color: #7a4141;
+}
+
+ol li::marker {
+  color: #7a4141;
+  font-weight: bold;
+}
+
+@media (max-width: 990px) {
+  #container-of-the-content {
+    width: 70%;
+    padding: 30px;
+  }
+}
+@media (max-width: 768px) {
+  #container-of-the-content {
+    width: 70%;
+    padding: 20px;
+  }
+  #Instructions-div {
+    padding: 10px;
+  }
+}
+@media (max-width: 480px) {
+  #container-of-the-content {
+    width: 80%;
+    padding: 20px;
+  }
+  #Instructions-div {
+    padding: 10px;
+  }
+}
